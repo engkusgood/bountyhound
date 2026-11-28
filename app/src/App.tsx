@@ -277,10 +277,11 @@ export default function App() {
 
       {!isFirebaseConfigured && (
         <section className="banner warn" role="alert">
-          <strong>Firebase config not set yet.</strong> Paste the real web app
-          config from the Firebase console into{' '}
-          <code>src/lib/firebase-config.ts</code> (see <code>app/README.md</code>
-          ). AI calls will fail visibly until then — no mock results are shown.
+          <strong>Firebase config not set yet.</strong> Copy{' '}
+          <code>app/.env.example</code> to <code>app/.env</code> and fill it
+          with the real web app config from the Firebase console (see{' '}
+          <code>app/README.md</code>). AI calls will fail visibly until then —
+          no mock results are shown.
         </section>
       )}
 
