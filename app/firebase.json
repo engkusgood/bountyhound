@@ -1,1 +1,1 @@
-{"firestore":{"rules":"firestore.rules"},"hosting":{"ignore":["firebase.json","**/.*","**/node_modules/**"],"public":"dist","rewrites":[{"destination":"/index.html","source":"**"}]}}
+{"firestore":{"rules":"firestore.rules"},"hosting":{"site":"bountyhound","ignore":["firebase.json","**/.*","**/node_modules/**"],"public":"dist","rewrites":[{"destination":"/index.html","source":"**"}]}}
